@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Outer circle -->
+  <circle cx="60" cy="60" r="58" fill="#8B1A1A" stroke="#6B0000" stroke-width="1.5"/>
+  <!-- Inner white circle -->
+  <circle cx="60" cy="60" r="48" fill="white"/>
+  <!-- Stylised tree / arch shape -->
+  <!-- Trunk -->
+  <rect x="57" y="72" width="6" height="22" rx="2" fill="#8B1A1A"/>
+  <!-- Base -->
+  <rect x="44" y="91" width="32" height="5" rx="2.5" fill="#8B1A1A"/>
+  <!-- Main arch / canopy -->
+  <path d="M60 20 C38 20 26 36 26 52 C26 66 36 76 60 76 C84 76 94 66 94 52 C94 36 82 20 60 20 Z" fill="#8B1A1A"/>
+  <!-- Inner light arc to give tree texture -->
+  <path d="M60 30 C44 30 36 42 36 53 C36 63 44 70 60 70 C76 70 84 63 84 53 C84 42 76 30 60 30 Z" fill="#C0392B"/>
+  <!-- Small white highlight dots -->
+  <circle cx="60" cy="48" r="5" fill="white" opacity="0.25"/>
+  <circle cx="48" cy="54" r="3.5" fill="white" opacity="0.2"/>
+  <circle cx="72" cy="54" r="3.5" fill="white" opacity="0.2"/>
+</svg>

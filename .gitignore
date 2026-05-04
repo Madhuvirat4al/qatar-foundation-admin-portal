@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+instance/
+*.db
+.env
+flask_err.txt
+flask_out.txt
+test_*.py
+migrate.py
